@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip source code
-        run: unzip -qo POS_Flutter_Android_iOS_v3.0.0.zip -d app
+        run: unzip -qo POS_Flutter_Android_iOS_v3.1.0.zip -d app
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
